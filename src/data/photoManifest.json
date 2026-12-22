@@ -1,0 +1,386 @@
+{
+  "andreja-pejic": {
+    "src": "/assets/models/andreja-pejic.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Andreja_Peji%C4%87"
+  },
+  "naomi-campbell": {
+    "src": "/assets/models/naomi-campbell.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Naomi_Campbell"
+  },
+  "kate-moss": {
+    "src": "/assets/models/kate-moss.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Kate_Moss"
+  },
+  "linda-evangelista": {
+    "src": "/assets/models/linda-evangelista.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Linda_Evangelista"
+  },
+  "cindy-crawford": {
+    "src": "/assets/models/cindy-crawford.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Cindy_Crawford"
+  },
+  "hunter-schafer": {
+    "src": "/assets/models/hunter-schafer.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Hunter_Schafer"
+  },
+  "christy-turlington": {
+    "src": "/assets/models/christy-turlington.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Christy_Turlington"
+  },
+  "heidi-klum": {
+    "src": "/assets/models/heidi-klum.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Heidi_Klum"
+  },
+  "adriana-lima": {
+    "src": "/assets/models/adriana-lima.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Adriana_Lima"
+  },
+  "gisele-bundchen": {
+    "src": "/assets/models/gisele-bundchen.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Gisele_B%C3%BCndchen"
+  },
+  "claudia-schiffer": {
+    "src": "/assets/models/claudia-schiffer.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Claudia_Schiffer"
+  },
+  "alessandra-ambrosio": {
+    "src": "/assets/models/alessandra-ambrosio.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Alessandra_Ambrosio"
+  },
+  "tyra-banks": {
+    "src": "/assets/models/tyra-banks.png",
+    "sourcePage": "https://en.wikipedia.org/wiki/Tyra_Banks"
+  },
+  "jean-shrimpton": {
+    "src": "/assets/models/jean-shrimpton.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Jean_Shrimpton"
+  },
+  "iman": {
+    "src": "/assets/models/iman.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Iman_(model)"
+  },
+  "twiggy": {
+    "src": "/assets/models/twiggy.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Twiggy"
+  },
+  "beverly-johnson": {
+    "src": "/assets/models/beverly-johnson.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Beverly_Johnson"
+  },
+  "veronica-webb": {
+    "src": "/assets/models/veronica-webb.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Veronica_Webb"
+  },
+  "shalom-harlow": {
+    "src": "/assets/models/shalom-harlow.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Shalom_Harlow"
+  },
+  "carolyn-murphy": {
+    "src": "/assets/models/carolyn-murphy.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Carolyn_Murphy"
+  },
+  "amber-valletta": {
+    "src": "/assets/models/amber-valletta.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Amber_Valletta"
+  },
+  "eva-herzigova": {
+    "src": "/assets/models/eva-herzigova.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Eva_Herzigov%C3%A1"
+  },
+  "stella-tennant": {
+    "src": "/assets/models/stella-tennant.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Stella_Tennant"
+  },
+  "nadja-auermann": {
+    "src": "/assets/models/nadja-auermann.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Nadja_Auermann"
+  },
+  "helena-christensen": {
+    "src": "/assets/models/helena-christensen.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Helena_Christensen"
+  },
+  "laetitia-casta": {
+    "src": "/assets/models/laetitia-casta.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Laetitia_Casta"
+  },
+  "carla-bruni": {
+    "src": "/assets/models/carla-bruni.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Carla_Bruni"
+  },
+  "tatjana-patitz": {
+    "src": "/assets/models/tatjana-patitz.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Tatjana_Patitz"
+  },
+  "stephanie-seymour": {
+    "src": "/assets/models/stephanie-seymour.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Stephanie_Seymour"
+  },
+  "pat-cleveland": {
+    "src": "/assets/models/pat-cleveland.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Pat_Cleveland"
+  },
+  "daria-werbowy": {
+    "src": "/assets/models/daria-werbowy.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Daria_Werbowy"
+  },
+  "grace-jones": {
+    "src": "/assets/models/grace-jones.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Grace_Jones"
+  },
+  "gemma-ward": {
+    "src": "/assets/models/gemma-ward.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Gemma_Ward"
+  },
+  "natalia-vodianova": {
+    "src": "/assets/models/natalia-vodianova.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Natalia_Vodianova"
+  },
+  "karolina-kurkova": {
+    "src": "/assets/models/karolina-kurkova.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Karol%C3%ADna_Kurkov%C3%A1"
+  },
+  "sasha-pivovarova": {
+    "src": "/assets/models/sasha-pivovarova.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Sasha_Pivovarova"
+  },
+  "natasha-poly": {
+    "src": "/assets/models/natasha-poly.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Natasha_Poly"
+  },
+  "anja-rubik": {
+    "src": "/assets/models/anja-rubik.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Anja_Rubik"
+  },
+  "freja-beha-erichsen": {
+    "src": "/assets/models/freja-beha-erichsen.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Freja_Beha_Erichsen"
+  },
+  "lily-cole": {
+    "src": "/assets/models/lily-cole.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Lily_Cole"
+  },
+  "raquel-zimmermann": {
+    "src": "/assets/models/raquel-zimmermann.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Raquel_Zimmermann"
+  },
+  "lara-stone": {
+    "src": "/assets/models/lara-stone.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Lara_Stone"
+  },
+  "doutzen-kroes": {
+    "src": "/assets/models/doutzen-kroes.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Doutzen_Kroes"
+  },
+  "candice-swanepoel": {
+    "src": "/assets/models/candice-swanepoel.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Candice_Swanepoel"
+  },
+  "behati-prinsloo": {
+    "src": "/assets/models/behati-prinsloo.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Behati_Prinsloo"
+  },
+  "joan-smalls": {
+    "src": "/assets/models/joan-smalls.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Joan_Smalls"
+  },
+  "sui-he": {
+    "src": "/assets/models/sui-he.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Sui_He"
+  },
+  "fei-fei-sun": {
+    "src": "/assets/models/fei-fei-sun.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Fei_Fei_Sun"
+  },
+  "du-juan": {
+    "src": "/assets/models/du-juan.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Du_Juan"
+  },
+  "jourdan-dunn": {
+    "src": "/assets/models/jourdan-dunn.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Jourdan_Dunn"
+  },
+  "liya-kebede": {
+    "src": "/assets/models/liya-kebede.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Liya_Kebede"
+  },
+  "sessilee-lopez": {
+    "src": "/assets/models/sessilee-lopez.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Sessilee_Lopez"
+  },
+  "chanel-iman": {
+    "src": "/assets/models/chanel-iman.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Chanel_Iman"
+  },
+  "alek-wek": {
+    "src": "/assets/models/alek-wek.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Alek_Wek"
+  },
+  "erin-wasson": {
+    "src": "/assets/models/erin-wasson.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Erin_Wasson"
+  },
+  "vittoria-ceretti": {
+    "src": "/assets/models/vittoria-ceretti.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Vittoria_Ceretti"
+  },
+  "mariacarla-boscono": {
+    "src": "/assets/models/mariacarla-boscono.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Mariacarla_Boscono"
+  },
+  "coco-rocha": {
+    "src": "/assets/models/coco-rocha.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Coco_Rocha"
+  },
+  "bianca-balti": {
+    "src": "/assets/models/bianca-balti.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Bianca_Balti"
+  },
+  "cara-delevingne": {
+    "src": "/assets/models/cara-delevingne.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Cara_Delevingne"
+  },
+  "karlie-kloss": {
+    "src": "/assets/models/karlie-kloss.png",
+    "sourcePage": "https://en.wikipedia.org/wiki/Karlie_Kloss"
+  },
+  "edie-campbell": {
+    "src": "/assets/models/edie-campbell.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Edie_Campbell"
+  },
+  "suki-waterhouse": {
+    "src": "/assets/models/suki-waterhouse.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Suki_Waterhouse"
+  },
+  "arizona-muse": {
+    "src": "/assets/models/arizona-muse.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Arizona_Muse"
+  },
+  "imaan-hammam": {
+    "src": "/assets/models/imaan-hammam.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Imaan_Hammam"
+  },
+  "binx-walton": {
+    "src": "/assets/models/binx-walton.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Binx_Walton"
+  },
+  "mica-arganaraz": {
+    "src": "/assets/models/mica-arganaraz.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Mica_Arga%C3%B1araz"
+  },
+  "rianne-van-rompaey": {
+    "src": "/assets/models/rianne-van-rompaey.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Rianne_Van_Rompaey"
+  },
+  "adwoa-aboah": {
+    "src": "/assets/models/adwoa-aboah.png",
+    "sourcePage": "https://en.wikipedia.org/wiki/Adwoa_Aboah"
+  },
+  "kendall-jenner": {
+    "src": "/assets/models/kendall-jenner.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Kendall_Jenner"
+  },
+  "gigi-hadid": {
+    "src": "/assets/models/gigi-hadid.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Gigi_Hadid"
+  },
+  "bella-hadid": {
+    "src": "/assets/models/bella-hadid.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Bella_Hadid"
+  },
+  "kaia-gerber": {
+    "src": "/assets/models/kaia-gerber.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Kaia_Gerber"
+  },
+  "anok-yai": {
+    "src": "/assets/models/anok-yai.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Anok_Yai"
+  },
+  "adut-akech": {
+    "src": "/assets/models/adut-akech.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Adut_Akech"
+  },
+  "mona-tougaard": {
+    "src": "/assets/models/mona-tougaard.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Mona_Tougaard"
+  },
+  "hoyeon-jung": {
+    "src": "/assets/models/hoyeon-jung.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Jung_Ho-yeon"
+  },
+  "alex-consani": {
+    "src": "/assets/models/alex-consani.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Alex_Consani"
+  },
+  "jill-kortleve": {
+    "src": "/assets/models/jill-kortleve.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Jill_Kortleve"
+  },
+  "paloma-elsesser": {
+    "src": "/assets/models/paloma-elsesser.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Paloma_Elsesser"
+  },
+  "teddy-quinlivan": {
+    "src": "/assets/models/teddy-quinlivan.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Teddy_Quinlivan"
+  },
+  "indya-moore": {
+    "src": "/assets/models/indya-moore.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Indya_Moore"
+  },
+  "halima-aden": {
+    "src": "/assets/models/halima-aden.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Halima_Aden"
+  },
+  "leyna-bloom": {
+    "src": "/assets/models/leyna-bloom.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Leyna_Bloom"
+  },
+  "hari-nef": {
+    "src": "/assets/models/hari-nef.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Hari_Nef"
+  },
+  "winnie-harlow": {
+    "src": "/assets/models/winnie-harlow.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Winnie_Harlow"
+  },
+  "devon-aoki": {
+    "src": "/assets/models/devon-aoki.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Devon_Aoki"
+  },
+  "ujjwala-raut": {
+    "src": "/assets/models/ujjwala-raut.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Ujjwala_Raut"
+  },
+  "loli-bahia": {
+    "src": "/assets/models/loli-bahia.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Loli_Bahia"
+  },
+  "lucky-blue-smith": {
+    "src": "/assets/models/lucky-blue-smith.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Lucky_Blue_Smith"
+  },
+  "alton-mason": {
+    "src": "/assets/models/alton-mason.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Alton_Mason"
+  },
+  "david-gandy": {
+    "src": "/assets/models/david-gandy.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/David_Gandy"
+  },
+  "sean-o-pry": {
+    "src": "/assets/models/sean-o-pry.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Sean_O'Pry"
+  },
+  "ashley-graham": {
+    "src": "/assets/models/ashley-graham.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Ashley_Graham_(model)"
+  },
+  "liu-wen": {
+    "src": "/assets/models/liu-wen.jpg",
+    "sourcePage": "https://en.wikipedia.org/wiki/Liu_Wen_(model)"
+  },
+  "sora-choi": {
+    "src": "/assets/models/sora-choi.jpg",
+    "sourcePage": "https://ko.wikipedia.org/wiki/%EC%B5%9C%EC%86%8C%EB%9D%BC"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Miranda Merchbish",
+  "description": "Global modelling and talent marketing platform featuring 100+ genuine runway icons, editorial models, digital creators, and public figures.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
